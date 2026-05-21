@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleverTap Login Demo</string>
+
+    <!-- Login screen -->
+    <string name="welcome_title">Welcome</string>
+    <string name="welcome_subtitle">Sign in to start using CleverTap features</string>
+    <string name="login_title">Login</string>
+    <string name="login_subtitle">Fill in your details to continue</string>
+    <string name="hint_name">Name</string>
+    <string name="hint_phone">Phone</string>
+    <string name="hint_phone_helper">Include country code, e.g. +44 7700 900000</string>
+    <string name="hint_identity">Identity (email or user ID)</string>
+    <string name="hint_identity_helper">Used as the CleverTap profile identity</string>
+    <string name="btn_login">Continue</string>
+    <string name="login_footer">By continuing you agree to receive notifications</string>
+
+    <!-- Home screen -->
+    <string name="home_actions_title">Try CleverTap actions</string>
+    <string name="home_actions_subtitle">Send sample events to verify your setup</string>
+    <string name="btn_event">Raise event \"Product Viewed\"</string>
+    <string name="btn_charged">Raise Charged event</string>
+    <string name="btn_token">Print FCM token to Logcat</string>
+    <string name="btn_logout">Log out</string>
+
+    <string name="push_info_title">Push notifications</string>
+    <string name="push_info_body">FCM tokens are forwarded to CleverTap automatically. Send a test push from the CleverTap (EU1) dashboard to this user identity to verify delivery.</string>
+</resources>

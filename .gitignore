@@ -1,0 +1,25 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Build outputs
+**/build/
+**/out/
+
+# Secrets / config
+google-services.json
+*.keystore
+*.jks
+*.p12
+*.properties.local
+
+# Logs and IDE
+*.log
+.kotlin/
